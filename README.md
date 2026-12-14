@@ -1,6 +1,4 @@
 #Verilog_HDL-Digital-circuits-VLSI
-##Verilog designs, testbenches, RTL schematics, waveforms, and circuit reference sheets for basic combinational and sequential digital circuits.
-
 ## Overview
 
 This repository brings together Verilog HDL implementations and testbenches for fundamental combinational and sequential digital logic circuits, organized into individual project folders for clean version control and simulation review. Each circuit folder is structured to hold the Verilog design source, testbench, RTL schematic, simulation waveform, and a single-page visual reference sheet containing the circuit logic diagram, truth table, Boolean expression, and a concise two-line working description.
